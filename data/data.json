@@ -1,0 +1,44 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Alex",
+      "email": "alex@example.com"
+    },
+    {
+      "id": 2,
+      "name": "Sam",
+      "email": ""
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "CLI Tool",
+      "description": "Project manager CLI",
+      "due_date": "2026-12-31",
+      "owner_id": 1
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Implement add-task",
+      "status": "complete",
+      "project_id": 1,
+      "assigned_to": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Write README",
+      "status": "pending",
+      "project_id": 1,
+      "assigned_to": [
+        2
+      ]
+    }
+  ]
+}
